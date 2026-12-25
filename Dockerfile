@@ -1,5 +1,5 @@
 FROM python:3.13-alpine AS builder
-COPY --from=ghcr.io/astral-sh/uv:0.12 /uv /bin/
+COPY --from=ghcr.io/astral-sh/uv:0.14 /uv /bin/
 ENV UV_LINK_MODE=copy UV_COMPILE_BYTECODE=0
 WORKDIR /app
 COPY pyproject.toml uv.lock .python-version ./
